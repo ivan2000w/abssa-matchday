@@ -2,7 +2,7 @@
   "division": "4B",
   "season": "2026/27",
   "sourceUrl": "https://www.abssa.be/Abssabe-01",
-  "fetchedAt": "2026-12-06T00:29:04.476Z",
+  "fetchedAt": "2026-12-13T07:41:48.162Z",
   "sourceStatus": "verified",
   "matches": [
     {
@@ -1200,10 +1200,10 @@
       "time": "12:30",
       "home": "WATERMAEL FC 3",
       "away": "FRIENDS SPIRIT AUD",
-      "homeScore": null,
-      "awayScore": null,
-      "note": "(N.C.)",
-      "status": "scheduled"
+      "homeScore": 0,
+      "awayScore": 5,
+      "note": "(FF- )",
+      "status": "final"
     },
     {
       "id": "4b-15-2",
@@ -1272,10 +1272,10 @@
       "time": "12:00",
       "home": "AZUR RCS 4",
       "away": "SANSERIF FC",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 1,
       "note": "",
-      "status": "scheduled"
+      "status": "final"
     },
     {
       "id": "4b-16-1",
@@ -1284,10 +1284,10 @@
       "time": "12:30",
       "home": "STRING PENELOPE 2",
       "away": "BLUE THRILLS",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 4,
       "note": "",
-      "status": "scheduled"
+      "status": "final"
     },
     {
       "id": "4b-16-3",
@@ -1296,10 +1296,10 @@
       "time": "12:30",
       "home": "FRIENDS SPIRIT AUD",
       "away": "BLEU-BLANC (ENT)R.",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 5,
       "note": "",
-      "status": "scheduled"
+      "status": "final"
     },
     {
       "id": "4b-16-5",
@@ -1308,10 +1308,10 @@
       "time": "12:30",
       "home": "BRUSSELS LTC 3",
       "away": "NEPTUNE FC",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 3,
+      "awayScore": 4,
       "note": "",
-      "status": "scheduled"
+      "status": "final"
     },
     {
       "id": "4b-16-7",
@@ -1320,10 +1320,10 @@
       "time": "12:30",
       "home": "WATERMAEL FC 3",
       "away": "PICARDIE AS 1",
-      "homeScore": null,
-      "awayScore": null,
-      "note": "",
-      "status": "scheduled"
+      "homeScore": 5,
+      "awayScore": 0,
+      "note": "( -FF)",
+      "status": "final"
     },
     {
       "id": "4b-16-6",
@@ -1332,10 +1332,10 @@
       "time": "14:00",
       "home": "CORNAC UNITED FC 1",
       "away": "ZIJP FC",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 1,
       "note": "",
-      "status": "scheduled"
+      "status": "final"
     },
     {
       "id": "4b-16-2",
@@ -1344,10 +1344,10 @@
       "time": "14:45",
       "home": "TIEKSS WEMMEL",
       "away": "COSMOS BRUWOLF MJ 1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 6,
+      "awayScore": 1,
       "note": "",
-      "status": "scheduled"
+      "status": "final"
     },
     {
       "id": "4b-17-1",
@@ -2194,155 +2194,155 @@
     {
       "position": 1,
       "team": "ZIJP FC",
-      "played": 14,
+      "played": 15,
       "won": 12,
-      "lost": 1,
+      "lost": 2,
       "drawn": 1,
-      "goalsFor": 60,
-      "goalsAgainst": 16,
+      "goalsFor": 61,
+      "goalsAgainst": 18,
       "points": 37
     },
     {
       "position": 2,
       "team": "TIEKSS WEMMEL",
-      "played": 14,
-      "won": 8,
+      "played": 15,
+      "won": 9,
       "lost": 3,
       "drawn": 3,
-      "goalsFor": 45,
-      "goalsAgainst": 27,
-      "points": 27
+      "goalsFor": 51,
+      "goalsAgainst": 28,
+      "points": 30
     },
     {
       "position": 3,
-      "team": "BRUSSELS LTC 3",
-      "played": 14,
-      "won": 8,
+      "team": "NEPTUNE FC",
+      "played": 15,
+      "won": 9,
       "lost": 5,
       "drawn": 1,
-      "goalsFor": 36,
-      "goalsAgainst": 19,
-      "points": 25
+      "goalsFor": 39,
+      "goalsAgainst": 28,
+      "points": 28
     },
     {
       "position": 4,
-      "team": "NEPTUNE FC",
-      "played": 14,
+      "team": "BRUSSELS LTC 3",
+      "played": 15,
       "won": 8,
-      "lost": 5,
+      "lost": 6,
       "drawn": 1,
-      "goalsFor": 35,
-      "goalsAgainst": 25,
+      "goalsFor": 39,
+      "goalsAgainst": 23,
       "points": 25
     },
     {
       "position": 5,
-      "team": "COSMOS BRUWOLF MJ 1",
-      "played": 14,
+      "team": "BLEU-BLANC (ENT)R.",
+      "played": 15,
       "won": 7,
-      "lost": 4,
+      "lost": 5,
       "drawn": 3,
-      "goalsFor": 38,
-      "goalsAgainst": 23,
+      "goalsFor": 43,
+      "goalsAgainst": 31,
       "points": 24
     },
     {
       "position": 6,
-      "team": "BLEU-BLANC (ENT)R.",
-      "played": 14,
-      "won": 6,
+      "team": "COSMOS BRUWOLF MJ 1",
+      "played": 15,
+      "won": 7,
       "lost": 5,
       "drawn": 3,
-      "goalsFor": 38,
-      "goalsAgainst": 30,
-      "points": 21
+      "goalsFor": 39,
+      "goalsAgainst": 29,
+      "points": 24
     },
     {
       "position": 7,
       "team": "CORNAC UNITED FC 1",
-      "played": 14,
-      "won": 6,
+      "played": 15,
+      "won": 7,
       "lost": 6,
       "drawn": 2,
-      "goalsFor": 34,
-      "goalsAgainst": 40,
-      "points": 20
+      "goalsFor": 36,
+      "goalsAgainst": 41,
+      "points": 23
     },
     {
       "position": 8,
       "team": "WATERMAEL FC 3",
-      "played": 13,
-      "won": 6,
-      "lost": 6,
+      "played": 15,
+      "won": 7,
+      "lost": 7,
       "drawn": 1,
-      "goalsFor": 22,
-      "goalsAgainst": 21,
-      "points": 19
+      "goalsFor": 27,
+      "goalsAgainst": 26,
+      "points": 22
     },
     {
       "position": 9,
       "team": "SANSERIF FC",
-      "played": 14,
-      "won": 5,
+      "played": 15,
+      "won": 6,
       "lost": 5,
       "drawn": 4,
-      "goalsFor": 18,
+      "goalsFor": 19,
       "goalsAgainst": 21,
-      "points": 19
+      "points": 22
     },
     {
       "position": 10,
       "team": "AZUR RCS 4",
-      "played": 14,
+      "played": 15,
       "won": 5,
-      "lost": 7,
+      "lost": 8,
       "drawn": 2,
       "goalsFor": 34,
-      "goalsAgainst": 35,
+      "goalsAgainst": 36,
       "points": 17
     },
     {
       "position": 11,
       "team": "BLUE THRILLS",
-      "played": 14,
-      "won": 4,
+      "played": 15,
+      "won": 5,
       "lost": 9,
       "drawn": 1,
-      "goalsFor": 27,
-      "goalsAgainst": 33,
-      "points": 13
+      "goalsFor": 31,
+      "goalsAgainst": 35,
+      "points": 16
     },
     {
       "position": 12,
       "team": "FRIENDS SPIRIT AUD",
-      "played": 13,
-      "won": 3,
-      "lost": 7,
+      "played": 15,
+      "won": 4,
+      "lost": 8,
       "drawn": 3,
-      "goalsFor": 18,
-      "goalsAgainst": 29,
-      "points": 12
+      "goalsFor": 24,
+      "goalsAgainst": 34,
+      "points": 15
     },
     {
       "position": 13,
       "team": "STRING PENELOPE 2",
-      "played": 14,
+      "played": 15,
       "won": 3,
-      "lost": 8,
+      "lost": 9,
       "drawn": 3,
-      "goalsFor": 17,
-      "goalsAgainst": 43,
+      "goalsFor": 19,
+      "goalsAgainst": 47,
       "points": 12
     },
     {
       "position": 14,
       "team": "PICARDIE AS 1",
-      "played": 14,
+      "played": 15,
       "won": 1,
-      "lost": 11,
+      "lost": 12,
       "drawn": 2,
       "goalsFor": 9,
-      "goalsAgainst": 69,
+      "goalsAgainst": 74,
       "points": 5
     }
   ]
